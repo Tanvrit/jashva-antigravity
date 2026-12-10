@@ -1,0 +1,20 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "jashva",
+  "displayName": "Jashva",
+  "version": "1.1.0",
+  "description": "Create an editable wedding invitation card, draft marriage biodata, or check the event schedule from a shared Jashva invitation.",
+  "logo": "assets/jashva.png",
+  "suggestedPrompts": [
+    "Create a wedding invitation for Asha and Rohan with a 5 pm ceremony and 7 pm dinner.",
+    "What’s the schedule on this Jashva invitation? https://jashva.com/j/L2Y4I8I4NM",
+    "Help me draft a marriage biodata. Ask which details I want to include."
+  ],
+  "author": {
+    "name": "Tanvrit",
+    "url": "https://tanvrit.com/"
+  },
+  "homepage": "https://jashva.com/ai-invitations/",
+  "repository": "https://github.com/Tanvrit/jashva-antigravity",
+  "keywords": ["wedding invitation", "invitation card", "marriage biodata", "event schedule", "jashva"]
+}
